@@ -1,0 +1,6 @@
+function compute_scores()
+build_seasonal_vs_yearly_metric_comparison;
+Revision_run_score_sensitivity;
+build_critical_lambda_threshold_table_v2("seasonal_krep");
+build_critical_lambda_threshold_table_v2("seasonal_yearly_high_vs_mid");
+end
