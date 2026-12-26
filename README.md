@@ -4,6 +4,14 @@ MATLAB code and hourly weather inputs for *Seasonal Multi-View Typical Scenario 
 
 The study compares four clustering methods and two sampling strategies, optimizes four operating configurations, and evaluates the reconstructed totals against independent daily dispatch in 2022. All representative days, modeled loads, dispatch schedules and summary tables are generated locally. The repository contains no precomputed schedules, figures or plotting routines.
 
+## Use and permissions
+
+This repository supports peer review and reproduction of the results reported in the paper.
+
+**Please obtain prior written permission from the authors** before reposting, redistributing, or republishing their original code or documentation, in whole or in part, or using it in another project. To request permission, email [lzihaohao@163.com](mailto:lzihaohao@163.com) with a brief description of your intended use.
+
+Third-party data and software remain subject to their respective terms of use.
+
 ## Requirements
 
 The numerical workflow was tested on Windows with MATLAB R2024b, Statistics and Machine Learning Toolbox, and the Gurobi 13.0.0 MATLAB interface. A working Gurobi license is required for dispatch. Use a license that supports the full models. Keep the solver installation and license outside this repository. Run `which gurobi` in MATLAB to confirm the interface is on the path. The optional memory benchmark uses Windows .NET.
